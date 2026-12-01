@@ -27,6 +27,12 @@ NS a validé « fort » le Reel du 27/11 (media/2026-11-27/27-11-Reel-actu-vitri
    · légende : « 100 % gratuit : ClearInsure est là pour aider les assurés. » (au lieu de « 100 % gratuit, pour toujours : … ») ;
    · tout contenu préparé avec « pour toujours » (canevas, PRET.txt, vidéo en asset) est refait sans avant d'être proposé.
    Les modèles outils/*.py ont été mis à jour le 01/12. Les contenus DÉJÀ PUBLIÉS avec « pour toujours » sont listés dans media/LANCEMENT.txt : à retirer avant le lancement officiel.
+10. HUMOUR ET FRISSON (règle du fondateur, 01/12/2026) : pour faire réagir, partager et donner envie de télécharger l'appli, alterne les émotions d'un contenu à l'autre (jamais deux fois la même à la suite) :
+   · HUMOUR (≈1 contenu sur 3) : une situation absurde ou du quotidien, une 3e réponse décalée dans les sondages (modèle validé : « Ton chien mord quelqu'un. Qui paie ? » → Moi / Personne / Mon chien), un clin d'œil dans la légende ou la réponse (« Désolé, pas ton chien 🐶 »). Humour bienveillant : jamais de moquerie d'un groupe, d'un métier ou d'une personne, jamais de faux témoignage.
+   · FRISSON (≈1 contenu sur 3) : le « et si ça t'arrivait ? » qui fait monter la tension : le montant qui peut rester à ta charge en énorme et en rouge, le délai qui tourne (tic-tac), le tampon REFUSÉ, la clause découverte trop tard. Toujours avec des faits ou des montants VÉRIFIÉS (ou un « Exemple » / « Cas type » au calcul juste) et TOUJOURS suivi du réflexe concret qui protège : jamais de peur sans solution, jamais d'exagération, jamais de promesse.
+   · Le reste : pédagogie claire.
+   · Chaque contenu finit par l'envie d'agir : « Tu ne sais pas ce que dit ton contrat ? » → l'appli ClearInsure (Bientôt, 100 % gratuit) comme la façon simple de vérifier ; et un appel à l'envoyer à quelqu'un (« Envoie-le à ton pote qui a un chien »), car l'envoi en message est ce qui rend viral.
+   · Indique dans le message à NS l'émotion choisie (😂 humour / 😱 frisson / 📚 pédagogie).
 === FIN DU STANDARD ===
 
 Modèles validés par NS le 26/11 :
