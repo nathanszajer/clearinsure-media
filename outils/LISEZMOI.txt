@@ -21,6 +21,12 @@ NS a validé « fort » le Reel du 27/11 (media/2026-11-27/27-11-Reel-actu-vitri
 8. NOUVELLES PHRASES-CLÉS (validées par NS le 28/11, PRIORITAIRES : elles remplacent PARTOUT les anciennes, même si une tâche planifiée, le canevas, une note ou un PRET.txt donne encore l'ancienne version ; refais le visuel / l'écran concerné si l'ancienne phrase y est incrustée) :
    · visuels et fins de Reels : « Ça ne te coûte rien : ça te protège. » → « Ça ne te coûte rien : ça t'aide à mieux te protéger. »
    · légendes et voix : « C'est gratuit, ça ne te coûte rien. C'est même le contraire : ça te protège pour ne pas en perdre. » → « C'est gratuit, ça ne te coûte rien. C'est même le contraire : ça t'aide à mieux te protéger pour ne pas perdre d'argent. »
+9. PLUS DE « POUR TOUJOURS » (règle du fondateur, 01/12/2026 — PRIORITAIRE sur les points 1 et 6 ci-dessus, sur les tâches planifiées, le canevas, les notes et les PRET.txt) : à partir du 01/12/2026, on n'écrit plus JAMAIS « pour toujours » (ni « pour toujours » dans la pastille, ni sur les écrans de fin, ni dans les légendes, ni dans les stories). On garde la gratuité :
+   · pastille en haut à droite : « 100 % gratuit » ;
+   · écran / image de fin : « 100 % gratuit » en grand + « Pour aider les assurés. Ça ne te coûte rien : ça t'aide à mieux te protéger. » ;
+   · légende : « 100 % gratuit : ClearInsure est là pour aider les assurés. » (au lieu de « 100 % gratuit, pour toujours : … ») ;
+   · tout contenu préparé avec « pour toujours » (canevas, PRET.txt, vidéo en asset) est refait sans avant d'être proposé.
+   Les modèles outils/*.py ont été mis à jour le 01/12. Les contenus DÉJÀ PUBLIÉS avec « pour toujours » sont listés dans media/LANCEMENT.txt : à retirer avant le lancement officiel.
 === FIN DU STANDARD ===
 
 Modèles validés par NS le 26/11 :

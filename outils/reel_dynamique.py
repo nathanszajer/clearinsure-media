@@ -68,7 +68,7 @@ S.append((20.6,25.4,'radial-gradient(1200px 900px at 50% 40%,#0f3d3a,#0a111f 70%
 {E(21.9,'<div class="row"><div class="ic">1️⃣</div><div class="t">Tu ajoutes ton contrat</div></div>','left')}
 {E(22.4,'<div class="row"><div class="ic">2️⃣</div><div class="t">Tu vois ce qui est couvert</div></div>','left')}
 {E(22.9,'<div class="row"><div class="ic">3️⃣</div><div class="t">Un pro si besoin</div></div>','left')}
-{E(23.5,'<div style="background:#12a982;border-radius:26px;padding:26px 34px;text-align:center"><div style="font-weight:800;font-size:52px">100 % gratuit, pour toujours</div><div style="font-size:32px;margin-top:6px">Ça ne te coûte rien&#8239;: ça te protège.</div></div>','pop')}
+{E(23.5,'<div style="background:#12a982;border-radius:26px;padding:26px 34px;text-align:center"><div style="font-weight:800;font-size:52px">100 % gratuit</div><div style="font-size:32px;margin-top:6px">Ça ne te coûte rien&#8239;: ça te protège.</div></div>','pop')}
 <div class="foot">{LEG}</div>'''))
 DUR=25.4
 html='<div id="v"><div id="bar"></div>'+LOGO+''.join(f'<div class="sc" data-a="{a}" data-b="{b}" style="background:{bg}">{c}</div>' for a,b,bg,c in S)+'</div>'

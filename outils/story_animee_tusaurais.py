@@ -30,7 +30,7 @@ R=f'''<div class="s" style="height:1920px;padding:110px 90px 100px;gap:34px">{LO
 <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#7fe0c0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>
 <div style="display:flex;flex-direction:column;gap:10px"><div style="font-weight:800;font-size:28px;letter-spacing:3px;color:#7fe0c0">L’ASTUCE CLEARINSURE</div>
 <div style="font-size:36px;line-height:1.3;color:#f6f7f9">Bientôt dans l’appli : <b>ajoute ton contrat une seule fois</b>, et retrouve tes conditions générales <b>en un clic</b>.</div>
-<div style="font-size:28px;font-weight:700;color:#7fe0c0">100 % gratuit, pour toujours.</div></div></div>
+<div style="font-size:28px;font-weight:700;color:#7fe0c0">100 % gratuit.</div></div></div>
 {BTN}
 <div style="margin-top:auto;font-size:24px;color:#667085">Information générale, pas un conseil en assurance.</div></div>'''
 JS=r"""

@@ -35,7 +35,7 @@ step(6,5,'Rassemble les preuves.','<b>Factures, photos, certificats</b> et une <
 f'''<div class="s">{LOGO}<div class="eb" style="color:#2a5ef5;margin-top:20px">À retenir</div>
 <div style="display:flex;flex-direction:column;gap:20px">
 <div class="card" style="background:#e8efff;padding:26px 36px"><div class="p" style="font-size:42px"><b>Photos → plainte → opposition → déclaration → preuves.</b></div></div>
-<div class="card" style="background:#e7f7f1;padding:26px 36px"><div style="font-weight:800;font-size:46px;color:#0e8a6a">100 % gratuit, pour toujours</div><div class="p" style="font-size:36px">Bientôt l’appli ClearInsure : tu vois en clair ce que couvre ton contrat. Ça ne te coûte rien : ça te protège.</div></div></div>
+<div class="card" style="background:#e7f7f1;padding:26px 36px"><div style="font-weight:800;font-size:46px;color:#0e8a6a">100 % gratuit</div><div class="p" style="font-size:36px">Bientôt l’appli ClearInsure : tu vois en clair ce que couvre ton contrat. Ça ne te coûte rien : ça te protège.</div></div></div>
 <div style="display:flex;align-items:center;gap:48px;margin:auto 0"><div style="position:relative;flex:none">{BOOK}<svg width="64" height="70" viewBox="0 0 60 70" style="position:absolute;right:-34px;bottom:-30px"><path d="M4 4 L4 56 L16 44 L25 64 L35 59 L26 40 L43 40 Z" fill="#0b1220" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg></div>
 <div><div style="font-weight:800;font-size:72px;letter-spacing:-0.02em;line-height:1.05">Enregistre ce post.</div><div class="p" style="font-size:38px;margin-top:10px">Le jour où ça t’arrive, tu l’auras sous la main.</div></div></div>
 <div style="font-size:36px;font-weight:800;color:#2a5ef5">Abonne-toi + active la cloche · Like · Partage</div>
