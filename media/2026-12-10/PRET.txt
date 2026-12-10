@@ -12,3 +12,5 @@ Envoie-la à quelqu’un qui vient d’adopter un chien ou un chat.
 Bientôt, l’appli ClearInsure. C'est gratuit, ça ne te coûte rien. C'est même le contraire : ça te protège pour ne pas en perdre.
 👉 Abonne-toi, active la cloche 🔔, like ❤️ et partage à quelqu’un que ça peut aider 📲
 #assuranceanimaux #assurancechien #mutuelleanimaux #veterinaire
+
+OPTIMISÉ LE 10/12 (STANDARD) : Reel refait avec outils/reel_2026-12-10_animaux.py → 10-12-Reel-animaux-plafond.mp4 (31 s, sans voix off, sans « pour toujours », fin officielle) ; légende → legende-optimisee.txt. Story sondage ostéo du canevas refaite → 10-12-Story-sondage-osteo.jpg (NS ajoute le sticker). En attente du ok de NS.
