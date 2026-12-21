@@ -1,0 +1,29 @@
+TYPE : Carrousel 6 images 1080×1350 — lun. 21/12, 19 h 30 + story vrai ou faux lunettes 100 % Santé (sticker quiz, publiée par NS vers 21 h 30, réponse mar. 22/12)
+TITRE : Perte d'emploi et prêt immobilier : qui paie ton crédit ?
+REMPLACE : Carrousel 15 du canevas, refait au STANDARD (outils/carrousel_2026-12-21_perte_emploi.py). Émotion : 😱 frisson.
+STATUT : en attente du « ok » de NS.
+SOURCES RELUES (21/12) : service-public.gouv.fr F21129 (vérifié le 09/10/2026) ; recoupement Que Choisir et Crédit Mutuel ; story : F33950 (vérifié le 13/03/2026).
+STORY : aucune story trouvée sur 7 jours (Windsor.ai) → réponse lunettes du 21/12 non proposée, paire décalée au 21/12 (question) et 22/12 (réponse).
+FICHIERS : 21-12-Carrousel-perte-emploi-pret-01…06.jpg ; 21-12-Story-vrai-ou-faux-lunettes.jpg
+LÉGENDE :
+🏠 Perte d’emploi et prêt immobilier : qui paie ton crédit ?
+
+Ton assurance de prêt… ou toi. Tout dépend d’une garantie.
+
+🔎 La garantie « perte d’emploi » est facultative : elle n’est peut-être pas dans ton contrat.
+👤 Elle vise en général le licenciement d’un salarié en CDI qui a droit à l’allocation chômage.
+⚠️ La démission, la rupture conventionnelle et le licenciement pour faute peuvent être exclus.
+⏱️ Carence (après la signature) et franchise (après la perte d’emploi) : deux périodes pendant lesquelles tu peux ne rien toucher.
+🧮 Exemple : mensualité de 900 €, garantie à 60 % → 540 € payés par l’assurance, 360 € pour toi. Les montants changent d’un contrat à l’autre.
+
+Source : service-public.gouv.fr, assurance perte d’emploi pour un prêt immobilier (fiche F21129, vérifiée le 09/10/2026).
+
+Tu ne sais pas ce que dit ton contrat ? Bientôt, l’appli ClearInsure : tu ajoutes ton contrat, tu vois en clair ce qui est couvert, et si besoin un professionnel t’accompagne. C’est gratuit, ça ne te coûte rien. C’est même le contraire : ça t’aide à mieux te protéger pour ne pas perdre d’argent.
+100 % gratuit : ClearInsure est là pour aider les assurés.
+
+Alors, A (ton assurance) ou B (toi) ? Réponds en commentaire 👇
+Envoie-le à quelqu’un qui rembourse un crédit 📲
+
+👉 Abonne-toi, active la cloche 🔔, like ❤️ et partage à quelqu’un que ça peut aider 📲
+
+#assuranceemprunteur #perteemploi #creditimmobilier #pretimmobilier #chomage
