@@ -9,25 +9,24 @@ SR='Source&nbsp;: gendarmerie (08/08/2023) ; service-public.gouv.fr, A15031.<br>
 SX='Source&nbsp;: service-public.gouv.fr, A15031 et F769.<br>'+LEG
 N=8
 ps=[
-page(NB(pill('🥂 NOUVEL AN',O)+f'''<div class="big" style="font-size:118px">Tu pars pour les&nbsp;fêtes.</div>
-<div class="h" style="font-size:86px">Ta maison reste seule.</div>
-<div class="big" style="font-size:96px;color:{R}">Et si on te cambriolait pendant ce&nbsp;temps ?</div>
-<div class="cta">Les bons réflexes → fais défiler</div>'''),'#3a1020',LEG,f'1/{N}'),
+page(NB(pill('🥂 RETOUR DU NOUVEL AN',O)+f'''<div class="big" style="font-size:112px">Tu rentres. Ta porte est&nbsp;<span style="color:{R}">forcée</span>.</div>
+<div class="h" style="font-size:78px">Télé, bijoux, cadeaux : tout a&nbsp;disparu.</div>
+<div class="big" style="font-size:92px;color:{R}">Et si ton assurance refusait de&nbsp;payer ?</div>
+<div class="cta">Fais défiler →</div>'''),'#3a1020',LEG,f'1/{N}'),
 page(NB(pill('😱 LE PIÈGE',R)+st('REFUSÉ',R)+f'''<div class="h" style="font-size:66px">Le vol peut être exclu de ton&nbsp;assurance si&nbsp;:</div>'''
 +row('🚪','Ta porte n’était pas fermée à&nbsp;clé','C’est une « négligence manifeste ».',R)
 +row('🔐','Volets, alarme, porte blindée…','Exigés par ton contrat, mais pas&nbsp;utilisés.',R)),'#3a1020',SV,f'2/{N}',cls='f'),
+page(NB(pill('🤔 LA VRAIE QUESTION',R)+f'''<div class="big" style="font-size:100px">Ton contrat exige quoi, <span style="color:{R}">exactement</span>&nbsp;?</div>'''
++row('🚪','Une porte blindée ?')+row('🚨','Une alarme ?')+row('🪟','Des volets fermés ?')
++f'''<div class="h" style="font-size:58px;color:{R}">Tout est écrit dans ton contrat. Tu l’as&nbsp;lu ?</div>'''),'#3a1020',SV,f'3/{N}',cls='f'),
 page(NB(pill('🔒 AVANT DE FERMER LA PORTE',B)+f'''<div class="big" style="font-size:130px;color:{B}">Tout est verrouillé&nbsp;?</div>'''
 +row('🪟','Portes, fenêtres et volets','Bien verrouillés.')
 +row('🔑','Serrures et verrous','Vérifie leur état avant de&nbsp;partir.')
-+row('💶','Pas de grosses sommes d’argent','Chez toi pendant ton&nbsp;absence.',R)),'#10264a',SA,f'3/{N}',cls='f'),
++row('💶','Pas de grosses sommes d’argent','Chez toi pendant ton&nbsp;absence.',R)),'#10264a',SA,f'4/{N}',cls='f'),
 page(NB(pill('👀 FAIS CROIRE QUE TU ES LÀ',O)+f'''<div class="big" style="font-size:110px;color:{O}">Une maison qui a l’air&nbsp;vivante.</div>'''
 +row('🪟','Un voisin ouvre et ferme tes&nbsp;volets')
 +row('📬','Ton courrier relevé','Par une personne de&nbsp;confiance.')
-+row('🙃','La clé sous le paillasson ?','Non. Ni sous le pot de&nbsp;fleurs.',R)),'#3a2408',SA,f'4/{N}',cls='f'),
-page(NB(pill('📱 SILENCE RADIO',B)+f'''<div class="big" style="font-size:150px;color:{B}">Poste au&nbsp;retour.</div>'''
-+row('📅','Pas de dates d’absence','Ni sur les réseaux, ni sur ta messagerie&nbsp;vocale.',R)
-+row('🏠','Pas ton adresse')
-+row('🔒','Compte en privé','Règle tes paramètres de confidentialité.')),'#10264a',SR,f'5/{N}',cls='f'),
++row('🙃','La clé sous le paillasson ?','Non. Ni sous le pot de&nbsp;fleurs.',R)),'#3a2408',SA,f'5/{N}',cls='f'),
 page(NB(pill('👮 GRATUIT',G)+f'''<div><div class="big" style="font-size:170px;color:{G};line-height:.9">OTV</div><div class="h" style="font-size:60px;margin-top:12px">Opération Tranquillité Vacances</div></div>'''
 +row('🚓','Des patrouilles près de chez toi','De jour comme de nuit, même le&nbsp;week-end.')
 +row('📞','Tu es prévenu','En cas d’anomalie (dégradation, cambriolage…).')
@@ -36,8 +35,9 @@ page(NB(pill('🚨 SI ÇA ARRIVE',R)+f'''<div class="big" style="font-size:110px
 +row('📸','Photographie tes objets de valeur','Puis range-les en lieu&nbsp;sûr.')
 +row('👮','Porte plainte','Police ou gendarmerie doivent l’enregistrer.')
 +row('⏱️','Déclare vite à ton assureur','Ton contrat te laisse au moins 2&nbsp;jours ouvrés.',R)),'#3a1020',SX,f'7/{N}',cls='f'),
-page(NB(pill('✅ ET TON CONTRAT ?',G)+f'''<div class="big" style="font-size:76px">Qu’est-ce que ton contrat <span style="color:{R}">exige</span> pour te couvrir en cas de&nbsp;vol ?</div>'''
-+row('📲','Bientôt, l’appli ClearInsure','Tu ajoutes ton contrat, tu vois en clair ce qui est&nbsp;couvert.','#12a982')
+page(NB(pill('✅ LA SOLUTION',G)+f'''<div class="big" style="font-size:78px">Sache <span style="color:{G}">avant de partir</span> ce que ton contrat&nbsp;exige.</div>'''
++row('📲','Bientôt, l’appli ClearInsure','Tu ajoutes ton contrat : tu vois en clair ce qu’il exige et ce qu’il&nbsp;couvre.','#12a982')
++row('🤝','Un doute ?','Un professionnel t’accompagne.','#12a982')
 +f'''<div><div class="big" style="font-size:84px;color:{G}">100 % gratuit</div><div class="p" style="margin-top:14px;font-size:40px">Pour aider les assurés. Ça ne te coûte rien :<br>ça t’aide à mieux te&nbsp;protéger.</div></div>
 <div class="cta" style="font-size:34px">Envoie-le à ceux qui partent pour le Nouvel&nbsp;An 🥂</div>'''),'#0a3a2c',LEG,f'8/{N}',cls='f'),
 ]
