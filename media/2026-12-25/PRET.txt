@@ -1,0 +1,7 @@
+TYPE : Reel (épisode « Ce qui change pour toi ») 1080×1350, 10,1 s — ven. 25/12, 13 h
+TITRE : Au 1er janvier 2027 · Taxe attentat 8,50 €
+REMPLACE : Post 17 du canevas (asset /_blob/dceae5e587dd341ce8a86e31a176417a, signature de série gardée). Émotion : 📚 pédagogie.
+STATUT : en attente du « ok » de NS.
+SOURCES RELUES (25/12) : service-public.gouv.fr A19032 (07/08/2026, maj 13/08/2026) : 6,50 € → 8,50 €, janvier 2027, contrats de biens ; arrêté du 24/07/2026 (Légifrance inaccessible ici) : « 1er janvier 2027 » et échéances confirmés par MACSF (« nouveaux contrats ainsi qu'aux cotisations arrivant à échéance à compter du 1er janvier 2027 ») et SMA BTP.
+FICHIERS : 25-12-CeQuiChange-2027-01.mp4 · thumb_offset 4000 ms
+LÉGENDE : voir canevas note c18 (texte exact envoyé à NS le 25/12).
