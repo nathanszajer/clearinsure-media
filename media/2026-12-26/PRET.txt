@@ -27,3 +27,4 @@ SOURCES RELUES (25/12) : F769 (vérifiée le 10/09/2025) : vol exclu si néglige
 
 VERSION 3 CAMBRIOLAGE (25/12, NS : retirer les réseaux sociaux, créer de l'angoisse pour amener ClearInsure comme solution) — REMPLACE la version 2 (mêmes fichiers) :
 8 images : 1 accroche « Tu rentres, ta porte est forcée… et si ton assurance refusait ? » · 2 REFUSÉ (F769) · 3 « Ton contrat exige quoi, exactement ? » · 4 verrouillage · 5 maison vivante · 6 OTV · 7 si ça arrive · 8 la solution ClearInsure. Sources : F769, A15031 (la source gendarmerie n'est plus utilisée).
+CORRECTION v3 (25/12, NS : image 7 ambiguë) : « Photographie tes objets de valeur » déplacé en image 4 (avant de partir) ; image 7 = « AU RETOUR, TU ES CAMBRIOLÉ ? Agis vite. » 1 plainte, 2 déclaration à l'assureur (au moins 2 jours ouvrés). Légende réordonnée de la même façon.

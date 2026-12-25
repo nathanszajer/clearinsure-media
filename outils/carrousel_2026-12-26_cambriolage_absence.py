@@ -8,6 +8,7 @@ SV='Source&nbsp;: service-public.gouv.fr, F769 (vérifiée le 10/09/2025).<br>'+
 SR='Source&nbsp;: gendarmerie (08/08/2023) ; service-public.gouv.fr, A15031.<br>'+LEG
 SX='Source&nbsp;: service-public.gouv.fr, A15031 et F769.<br>'+LEG
 N=8
+CSS+='.p7.sc{gap:44px}.p7 .row{padding:34px 40px}.p7 .row .ic{font-size:80px}.p7 .row .t{font-size:62px}.p7 .row .s{font-size:46px}'
 ps=[
 page(NB(pill('🥂 RETOUR DU NOUVEL AN',O)+f'''<div class="big" style="font-size:112px">Tu rentres. Ta porte est&nbsp;<span style="color:{R}">forcée</span>.</div>
 <div class="h" style="font-size:78px">Télé, bijoux, cadeaux : tout a&nbsp;disparu.</div>
@@ -20,8 +21,8 @@ page(NB(pill('🤔 LA VRAIE QUESTION',R)+f'''<div class="big" style="font-size:1
 +row('🚪','Une porte blindée ?')+row('🚨','Une alarme ?')+row('🪟','Des volets fermés ?')
 +f'''<div class="h" style="font-size:58px;color:{R}">Tout est écrit dans ton contrat. Tu l’as&nbsp;lu ?</div>'''),'#3a1020',SV,f'3/{N}',cls='f'),
 page(NB(pill('🔒 AVANT DE FERMER LA PORTE',B)+f'''<div class="big" style="font-size:130px;color:{B}">Tout est verrouillé&nbsp;?</div>'''
-+row('🪟','Portes, fenêtres et volets','Bien verrouillés.')
-+row('🔑','Serrures et verrous','Vérifie leur état avant de&nbsp;partir.')
++row('🔑','Portes, fenêtres, volets','Bien verrouillés. Serrures vérifiées.')
++row('📸','Photographie tes objets de&nbsp;valeur','Puis range-les en lieu&nbsp;sûr.')
 +row('💶','Pas de grosses sommes d’argent','Chez toi pendant ton&nbsp;absence.',R)),'#10264a',SA,f'4/{N}',cls='f'),
 page(NB(pill('👀 FAIS CROIRE QUE TU ES LÀ',O)+f'''<div class="big" style="font-size:110px;color:{O}">Une maison qui a l’air&nbsp;vivante.</div>'''
 +row('🪟','Un voisin ouvre et ferme tes&nbsp;volets')
@@ -31,10 +32,9 @@ page(NB(pill('👮 GRATUIT',G)+f'''<div><div class="big" style="font-size:170px;
 +row('🚓','Des patrouilles près de chez toi','De jour comme de nuit, même le&nbsp;week-end.')
 +row('📞','Tu es prévenu','En cas d’anomalie (dégradation, cambriolage…).')
 +row('⏳','Encore le temps avant le 31','Jusqu’à 3 jours avant le départ (police), la veille (gendarmerie).',G)),'#0a3a2c',SA,f'6/{N}',cls='f'),
-page(NB(pill('🚨 SI ÇA ARRIVE',R)+f'''<div class="big" style="font-size:110px">Tes preuves, <span style="color:{R}">avant</span> de&nbsp;partir.</div>'''
-+row('📸','Photographie tes objets de valeur','Puis range-les en lieu&nbsp;sûr.')
-+row('👮','Porte plainte','Police ou gendarmerie doivent l’enregistrer.')
-+row('⏱️','Déclare vite à ton assureur','Ton contrat te laisse au moins 2&nbsp;jours ouvrés.',R)),'#3a1020',SX,f'7/{N}',cls='f'),
+page(NB(pill('🚨 AU RETOUR, TU ES CAMBRIOLÉ ?',R)+f'''<div class="big" style="font-size:200px;color:{R};line-height:.95">Agis&nbsp;vite.</div>'''
++row('1️⃣','Porte plainte','Police ou gendarmerie doivent l’enregistrer.')
++row('2️⃣','Déclare le vol à ton assureur','Ton contrat te laisse au moins 2&nbsp;jours ouvrés.',R)),'#3a1020',SV,f'7/{N}',cls='f p7'),
 page(NB(pill('✅ LA SOLUTION',G)+f'''<div class="big" style="font-size:78px">Sache <span style="color:{G}">avant de partir</span> ce que ton contrat&nbsp;exige.</div>'''
 +row('📲','Bientôt, l’appli ClearInsure','Tu ajoutes ton contrat : tu vois en clair ce qu’il exige et ce qu’il&nbsp;couvre.','#12a982')
 +row('🤝','Un doute ?','Un professionnel t’accompagne.','#12a982')
