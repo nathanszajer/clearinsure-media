@@ -14,3 +14,8 @@ SOURCES RELUES (25/12) : INC « Cadeaux de Noël : gérer les erreurs du Père N
 TYPE : Carrousel 5 images · TITRE : Un verre de trop au réveillon : qui paie ta voiture ? (TOI) · Émotion : 😱 frisson + solution
 Script : outils/carrousel_2026-12-26_reveillon_alcool.py · FICHIERS : 26-12-Carrousel-reveillon-alcool-qui-paie-01.jpg … -05.jpg
 SOURCES RELUES (25/12) : service-public F2630 (copies justice.fr, maj 24/02/2025, et service-information-publique) : réparations et garantie conducteur non couvertes, victimes indemnisées par la RC, résiliation préavis 1 mois, majoration 150 % (alcool seul) / 400 % (infractions multiples) ; F2881 (vérifiée le 27/08/2026) : 0,5 g/l, 0,2 g/l probatoire, 135 € en général et 6 points, délit dès 0,8 g/l.
+
+3e ALTERNATIVE (25/12, thème choisi par NS : « Cambriolage des fêtes ») :
+TYPE : Carrousel 5 images · TITRE : Tu postes ton sapin… et tu pars : 3 réflexes anti-cambriolage · Émotion : 😱 frisson + solution
+Script : outils/carrousel_2026-12-26_cambriolage_fetes.py · FICHIERS : 26-12-Carrousel-cambriolage-fetes-01.jpg … -05.jpg
+SOURCES RELUES (25/12) : service-public A15031 (publiée le 04/07/2025, mise à jour le 13/07/2026) : OTV gratuite, inscription toute l'année, pas de dates de congés sur les réseaux ni sur la messagerie, objets de valeur photographiés puis en lieu sûr, courrier relevé, pas de clé sous le paillasson ou le pot de fleurs ; F34634 (vérifiée le 03/07/2025) : en ligne ou sur place, patrouilles, prévenu en cas d'anomalie ; gendarmerie, « Du bon usage des réseaux sociaux en vacances » (08/08/2023) : publier au retour, pas de dates d'absence ni d'adresse, paramètres de confidentialité.
