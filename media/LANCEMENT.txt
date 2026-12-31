@@ -36,3 +36,6 @@ NS a supprimé les anciens posts et gardé les versions améliorées. Contrôle 
 [ ] Post 4 — Exclusion ou limite
 [ ] Post 5 — Délais de déclaration (2 / 5 jours ouvrés)
 [ ] Stories du 23/11 (sondage, abonne-toi) si supprimées
+
+VISAGE DE NS (réponse de NS, 31/12/2026) : pas pour l'instant. Le lancement se fait sans visage. RAPPEL : reposer la question à NS 1 mois après le lancement (J+30), sauf s'il change d'avis avant.
+PLAN DE LANCEMENT DÉTAILLÉ : Claude Doc « ClearInsure — Plan de lancement Instagram » https://claude.ai/artifact/PkNy7vucFqWTJ3LufLFwEp (moteurs : carte de résultat partageable dans l'appli, série phare « Couvert ou pas ? », catégories = sommaire ; onglet « Réserve de contenus »).
