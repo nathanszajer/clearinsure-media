@@ -14,6 +14,7 @@ PLAN DE LANCEMENT (dans l'ordre, à cocher)
 [ ] 4. Tâches planifiées mises à jour (« Dans l'appli », « Télécharge l'appli : lien en bio », sticker Lien sur les stories réponses)
 [ ] 5. Mot-clé en commentaire « APPLI » → lien en message privé
 [ ] 6. Suivi utm + point chiffré à 2 semaines
+[ ] 8. Dès que J0 est connu : programmer (send_later / tâche planifiée) un rappel à J+30 pour reposer à NS la question du visage face caméra (réponse du 31/12 : « pas pour l'instant »)
 
 CONTENU RÉSERVÉ POUR LE LANCEMENT (choix de NS, 02/12/2026 : « excellent mais à garder pour quand l'appli sortira sur l'App Store ») :
 [ ] Post « Ton assurance habitation, quelle note ? » (note A–E) · media/2026-12-02/02-12-Post-note-A-E.jpg · à publier au lancement (avec ou juste après le Reel « C'est là »), en remplaçant « Bientôt » par « Disponible » sur le visuel et dans la légende, puis nouveau « ok » de NS. Légende de base : voir la session du 02/12 (même texte, « Bientôt » → « Dans l'appli », + « 📲 Télécharge l'appli : lien en bio »).
