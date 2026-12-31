@@ -8,4 +8,5 @@ FICHIER : 31-12-Interview-voyage-vol-annule.mp4 (asset canevas ecea95f6…, lign
 COMMENTAIRE À ÉPINGLER : « Pose ta question ici 👇 »
 SOURCES RELUES (31/12) : service-public.gouv.fr F35000 « Voyage en avion : vol annulé » (vérifiée le 01/03/2024) : remboursement sous 7 jours francs ou réacheminement ; 250 € ≤ 1 500 km, 400 € 1 500-3 500 km (et > 3 500 km dans l'UE), 600 € > 3 500 km UE ↔ hors UE ; pas d'indemnité si prévenu ≥ 2 semaines avant (ou conditions de réacheminement) ou force majeure (ex. tempête de neige) ; réclamation par lettre RAR. Règlement (UE) 2026/2202 du 16/09/2026 (réforme du 261/2004) : en vigueur le 22/10/2026, applicable 12 mois après (texte PE-CONS 39/26, art. 3) → règles actuelles toujours applicables au 31/12/2026, montants 250/400/600 € conservés dans le texte.
 V2 (31/12) : NS « trop rapide, on n'a pas le temps de lire » → écrans prolongés (accroche +2 s, question/réponse +2,5 s, carte exemple +3,5 s, réclamation/réflexe +3 s, écran appli +2 s), son prolongé en boucle sur le rythme ; 43,3 s.
-STATUT : en attente du « ok » de NS (v2).
+STATUT : NON PUBLIÉ.
+REFUSÉ PAR NS LE 31/12 : « non ne publie rien pour l'instant » (NS préfère avancer sur le plan de lancement). Ne pas reproposer, sauf s'il dit « reporté ».
