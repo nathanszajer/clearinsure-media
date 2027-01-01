@@ -1,0 +1,21 @@
+VENDREDI 01/01/2027 (Chabbat : coucher du soleil 17 h 03, réponse attendue avant 16 h 18 ; sortie samedi 17 h 59)
+
+1. TYPE : Post simple 1080×1350 — ven. 01/01, 13 h
+TITRE : COURTAGE · SANTÉ · Mutuelle : résilier à tout moment après 1 an
+POURQUOI : contenu prévu au canevas pour ce jour (Post 20, note c21), jamais proposé.
+THÈME : T1 courtage · santé / mutuelle (veille : T2 · voyage · vol annulé)
+FORMAT : post simple (veille : interview)
+ÉMOTION : 📚 pédagogie (veille : 📚 interview… non publiée ; avant-veille 😱)
+FICHIER : 01-01-Post-mutuelle-resilier-apres-1-an.jpg (asset canevas b0954a15…, déjà au STANDARD)
+SOURCES RELUES (01/01) : service-public.gouv.fr F20314 (vérifiée le 01/10/2026) : contrats annuels tacitement reconductibles, résiliables à tout moment après un an ; avis d'échéance au moins 15 jours avant, rappelant la date limite pour s'opposer à la reconduction.
+STATUT : en attente du « ok » de NS.
+
+2. TYPE : Carrousel 5 images 1080×1350 — sam. 02/01, 18 h 30 (fichiers dans media/2027-01-02/)
+TITRE : Chute au ski : les secours sur les pistes peuvent t'être facturés
+POURQUOI : rien au canevas pour le 02/01 ; post fabriqué (saison : vacances de Noël au ski), sujet absent du registre (le Reel du 15/12 traitait la carte européenne à l'étranger).
+THÈME : T2 sinistre par catégorie · loisirs / ski (veille : T1 · santé)
+FORMAT : carrousel (veille : post simple)
+ÉMOTION : 😱 frisson + solution (veille : 📚)
+SOURCES RELUES (01/01) : CGCT art. R2321-6 (Légifrance, en vigueur depuis le 09/04/2000 : ski alpin, ski de fond) ; réponse ministérielle JO Sénat 05/06/2025 (question 03383 : art. L2331-4 permet aux communes de demander le remboursement de tout ou partie des frais de secours, seuls ski alpin et ski de fond en montagne) ; réponse ministérielle JO AN 20/05/2014 (question 38416 : « seules les communes peuvent exiger… », « sous réserve d'informer le public par un affichage approprié »).
+SCRIPT : outils/carrousel_2027-01-02_secours_ski.py
+STATUT : en attente du « ok » de NS.
